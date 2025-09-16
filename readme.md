@@ -13,10 +13,9 @@ This project is a fully reproducible data pipeline and BI dashboard for analizin
 ```
 BANK_CHURN_RETENTION/
 ├── data_raw/               # Original CSV file from Maven Analytics
-├── dbt_bank_churn/         # dbt project (staging, marts, tests)
+├── dbt_bank_churn/         # dbt project (staging, marts, tests,seeds)
 ├── notebooks/              # Cleaning, analysis, and export
 │   ├── see_data.ipynb
-├── out/                    # Csv clean for dbt
 ├── reports/                # Power BI .pbix and screenshots
 ├── requirements.txt        # Python dependencies
 ├── .gitignore              # Excludes .duckdb, target/, checkpoints, etc.
