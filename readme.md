@@ -17,6 +17,7 @@ BANK_CHURN_RETENTION/
 ├── notebooks/              # Cleaning, analysis, and export
 │   ├── see_data.ipynb
 ├── reports/                # Power BI .pbix and screenshots
+|__ scr/                    # cleaning python
 ├── requirements.txt        # Python dependencies
 ├── .gitignore              # Excludes .duckdb, target/, checkpoints, etc.
 ├── README.md               # This file
