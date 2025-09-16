@@ -1,0 +1,69 @@
+version: 2
+
+models:
+  - name: stg_clean_account
+    schema: analytics
+    columns:
+      - name: customer_id
+        tests:
+          - not_null
+          - unique
+      - name: balance_currency
+        tests:
+          - not_null
+      - name: balance_value
+        tests:
+          - not_null
+      - name: num_of_products
+        tests:
+          - not_null
+      - name: has_cr_card
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['yes','no']
+      - name: tenure
+        tests:
+          - not_null
+      - name: is_active_member
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['yes','no']
+      - name: exited
+        tests:
+          - not_null
+          - accepted_values:
+              values: [1,0]    
+
+  - name: stg_clean_customer
+    schema: analytics
+    columns:
+      - name: customer_id
+        tests: 
+          - not_null
+          - unique
+      - name: surname
+        tests:
+          - not_null
+      - name: estimated_salary_currency
+        tests:
+          - not_null
+      - name: estimated_salary_value
+        tests:
+          - not_null
+      - name: credit_score
+        tests:
+          - not_null
+      - name: geography
+        tests:
+          - not_null
+      - name: gender
+        tests:
+          - not_null
+      - name: age
+        tests:
+          - not_null
+      - name: tenure
+        tests:
+          - not_null
