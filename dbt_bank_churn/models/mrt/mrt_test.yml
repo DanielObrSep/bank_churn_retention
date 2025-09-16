@@ -79,7 +79,7 @@ models:
           tests:
             - not_null
         - name: balance_cero
-          test:
+          tests:
             - not_null
             
     - name: mrt_view
