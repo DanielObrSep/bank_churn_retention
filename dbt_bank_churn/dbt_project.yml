@@ -31,9 +31,9 @@ clean-targets:         # directories to be removed by `dbt clean`
 # files using the `{{ config(...) }}` macro.
 models:
   dbt_bank_churn:
-    # Config indicated by + and applies to all files under models/example/
-    example:
-      +schema: "{{target.name}}"
-      +materialized: table
-      +stg matelrialized: table
-      +mrt matelrialized: table
+    +schema: analytics       
+    stg:
+      +materialized: view    
+    mrt:
+      +materialized: table   
+
