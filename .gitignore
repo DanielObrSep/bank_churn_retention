@@ -1,9 +1,19 @@
+# venv y cachés de Python
 venv/
 .venv/
+__pycache__/
+*.pyc
 
+# Artefactos de dbt
+dbt_bank_churn/target/
+dbt_bank_churn/logs/
+dbt_bank_churn/dbt_packages/
+dbt_bank_churn/seeds/clean_*.csv
+
+# DuckDB
 *.duckdb
+*.duckdb.wal
+
+# Logs
 logs/
-.logs/
-
-**/target
-
+*.log
